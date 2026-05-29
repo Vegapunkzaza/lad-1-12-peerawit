@@ -5,4 +5,7 @@ void main(){
   double momey = 1.56;
   bool x = true;
   print("Hello, $fname $age $momey $x");
+
+  print("i love my job 😘");
+
 }
